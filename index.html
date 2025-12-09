@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Denise Santos - Tattoo & Designer de Sobrancelhas</title>
+  <meta name="description" content="Estúdio Denise Santos - tatuagens e design de sobrancelhas em Santo André. Agende seu horário pelo WhatsApp.">
+  <style>
+    :root{
+      --teal:#0fb5a2;
+      --gold:#c6863a;
+      --purple:#8a2be2; /* Roxo sutil */
+      --lilac:#b092e2; /* Lilás sutil */
+      --dark:#22252a;
+      --muted:#6b6f76;
+      --bg:#ffffff;
+      --card:#fbfbfb;
+      --accent:#0aa38f;
+      --radius:14px;
+      --maxw:980px;
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:linear-gradient(180deg,#ffffff 0%, #f7f8f9 100%);color:var(--dark);line-height:1.6;}
+    .container{max-width:var(--maxw);margin:40px auto;padding:32px}
+
+    header{padding:20px;background:linear-gradient(90deg, rgba(138,43,226,0.06), rgba(176,146,226,0.04));border-radius:18px}
+    .logo-wrap{width:700px;height:700px;display:flex;align-items:center;justify-content:center;background:linear-gradient(180deg, rgba(138,43,226,0.06), rgba(176,146,226,0.03));border-radius:16px;padding:8px}
+    .logo-wrap img{max-width:100%;max-height:100%;object-fit:contain}
+    .hero{flex:1;display:flex;flex-direction:column;align-items:center;text-align:center}
+    h1{margin:10px 0 0;font-size:28px;letter-spacing:1px;color:var(--dark)}
+    h2{margin:0;font-size:24px;letter-spacing:0.5px;color:var(--dark);border-bottom:2px solid var(--lilac);padding-bottom:8px;margin-bottom:16px;}
+    .subtitle{margin-top:6px;color:var(--muted);font-size:15px}
+    .cta-row{margin-top:12px;display:flex;gap:12px;align-items:center}
+    .btn{display:inline-flex;align-items:center;gap:10px;padding:12px 16px;border-radius:10px;border:0;cursor:pointer;font-weight:600;transition:all 0.3s ease;}
+    .btn-primary{background:linear-gradient(90deg,var(--purple),var(--lilac));color:white;box-shadow:0 6px 18px rgba(138,43,226,0.12)}
+    .btn-ghost{background:transparent;border:1px solid #e6e6e6;padding:10px 14px;color:var(--dark)}
+    .btn-primary:hover{background:linear-gradient(90deg,var(--lilac),var(--purple));transform:translateY(-2px);box-shadow:0 8px 20px rgba(138,43,226,0.18)}
+    .btn-ghost:hover{background:#f0f0f0}
+
+    main{display:grid;grid-template-columns:1fr 360px;gap:24px;margin-top:22px}
+
+    .card{background:var(--card);border-radius:var(--radius);padding:24px;box-shadow:0 8px 25px rgba(16,24,40,0.08);transition:all 0.3s ease;}.card:hover{transform:translateY(-2px);box-shadow:0 12px 30px rgba(16,24,40,0.12)}
+    .service-list{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+    .service{padding:12px;border-radius:10px;background:linear-gradient(180deg,#fff,#fbfbfb);border:1px solid #f0f0f0;transition:all 0.3s ease;}.service:hover{border-color:var(--teal);box-shadow:0 4px 12px rgba(15,181,162,0.08)}
+    .service strong{display:block;color:var(--dark)}
+    .service small{color:var(--muted)}
+
+    .about p{color:var(--muted);line-height:1.8}
+    .contact{display:flex;flex-direction:column;gap:12px}
+    .contact .info{display:flex;flex-direction:column;gap:6px}
+    .info .line{display:flex;gap:8px;align-items:center}
+    .muted{color:var(--muted);font-size:14px}
+
+  .whatsapp-btn{position:fixed;bottom:20px;right:20px;background:var(--purple);color:#fff;padding:12px 20px;border-radius:10px;display:flex;align-items:center;gap:10px;font-weight:600;box-shadow:0 4px 12px rgba(0,0,0,0.15);transition:all 0.3s ease;z-index:1000}
+  .whatsapp-btn:hover{background:var(--lilac);transform:translateY(-2px);box-shadow:0 6px 16px rgba(0,0,0,0.2)}
+
+    footer{margin-top:40px;text-align:center;color:var(--muted);font-size:13px}
+
+    /* Responsive */
+    @media (max-width:900px){main{grid-template-columns:1fr} .logo-wrap{width:500px;height:500px}}
+
+    .copy-btn{background:#efefef;border-radius:8px;padding:8px 10px;border:1px solid #e4e4e4;cursor:pointer}
+    .instagram{color:#C13584;text-decoration:none;font-weight:600}
+
+    .testimonial{background:linear-gradient(180deg,#fff,#fcfcfc);padding:12px;border-radius:10px;border:1px solid #f0f0f0;display:flex;align-items:flex-start;gap:10px;transition:all 0.3s ease;}.testimonial:hover{border-color:var(--teal);box-shadow:0 4px 12px rgba(15,181,162,0.08)}
+    .depo-img{width:60px;height:60px;border-radius:50%;object-fit:cover;flex-shrink:0}
+    .address{font-weight:600}
+    .section-title{padding-left:8px}
+    .gallery-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+    .gallery-grid img{width:100%;height:100%;aspect-ratio:1/1;object-fit:cover;border-radius:12px;border:1px solid #eee;background:#fff}
+    .video-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+    .video-card{border-radius:12px;overflow:hidden;border:1px solid #eee;background:#000}
+    .video-card video{width:100%;height:auto;display:block}
+    .faq-list{display:grid;gap:10px}
+    .faq-item{background:linear-gradient(180deg,#fff,#fbfbfb);padding:12px;border-radius:10px;border:1px solid #f0f0f0}
+    .faq-item strong{display:block;margin-bottom:4px}
+    @media (max-width:900px){.gallery-grid{grid-template-columns:repeat(2,1fr)} .video-grid{grid-template-columns:1fr}}
+    .depo-section .cols{display:grid;grid-template-columns:280px 1fr;gap:12px;margin-top:8px}
+    .depo-photos{display:grid;grid-template-columns:repeat(3, 1fr);gap:10px}
+    .depo-photos img{width:100%;height:100%;aspect-ratio:1/1;object-fit:cover;border-radius:12px;border:1px solid #eee}
+    .depo-list{display:grid;gap:10px}
+    .stars{color:#f2b01e;font-size:14px}
+    @media (max-width:600px){.btn{padding:14px 18px} .container{padding:20px} .card{padding:16px} .about p{font-size:14px} .depo-section .cols{grid-template-columns:1fr} .testimonial{flex-direction:column;align-items:center;text-align:center} .service-list{grid-template-columns:1fr} .faq-list{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="hero">
+        <div class="logo-wrap">
+          <img src="logo.jpg" alt="Logo Denise Santos">
+        </div>
+        <h1>Denise Santos — Tattoo & Designer de Sobrancelhas</h1>
+        <div class="subtitle">Arte com precisão, segurança e estética. Realce sua beleza com confiança.</div>
+        <div class="cta-row">
+          
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section>
+        <div class="card about">
+          <h2>Por que escolher o Estúdio Denise Santos?</h2>
+          <p>Com anos de experiência em tatuagem e design de sobrancelhas, Denise combina técnica apurada com atenção estética. Nosso estúdio utiliza materiais esterilizados, tintas de alta qualidade e um atendimento personalizado para cada cliente. Independente se você busca um traço delicado nas sobrancelhas ou uma tattoo autoral, aqui sua ideia vira arte.</p>
+          <p><strong>Resultados naturais — Procedimentos seguros — Atendimento exclusivo</strong></p>
+        </div>
+
+        <div class="card" style="margin-top:14px">
+  <h2 class="section-title">Sobre Denise Santos</h2>
+  <p class="muted" style="line-height:1.8">Denise Santos é uma profissional apaixonada por arte e beleza, com anos de experiência em tatuagem e design de sobrancelhas. Sua jornada começou com o desejo de transformar e realçar a beleza natural de cada cliente, utilizando técnicas precisas e um olhar artístico apurado.</p>
+  <p class="muted" style="line-height:1.8">Especializada em estilos variados — desde o delicado fineline até o impactante blackwork — Denise também é referência em design de sobrancelhas (correções que harmonizam o rosto). No Estúdio Denise Santos, cada trabalho é único, feito com dedicação, materiais de alta qualidade e compromisso inabalável com a segurança e satisfação do cliente.</p>
+</div>
+
+        <div class="card services" style="margin-top:14px">
+          <h2 class="section-title">Serviços</h2>
+          <div class="service-list">
+            <div class="service"><strong>Design de sobrancelhas</strong><small>Realce seu olhar com técnicas de microblading e correções para uma simetria perfeita e natural.</small></div>
+            <div class="service"><strong>Tatuagem personalizada</strong><small>Crie sua arte exclusiva em estilos como blackwork e fineline, com traços precisos e seguros.</small></div>
+            <div class="service"><strong>Cover-up e Retoque</strong><small>Transforme ou revitalize tatuagens antigas com novas criações ou retoques que devolvem a vivacidade à sua arte.</small></div>
+            <div class="service"><strong>Manutenção e Cuidados</strong><small>Oferecemos orientações completas de pós-procedimento e retoques para garantir a longevidade e a beleza do seu trabalho.</small></div>
+            <div class="service"><strong>Desenho Realista</strong><small>Criação de desenhos com alto nível de detalhe e realismo, capturando a essência de retratos, animais e objetos com profundidade e precisão.</small></div>
+          </div>
+        </div>
+
+        <div class="card" style="margin-top:14px">
+          <h2 class="section-title">Desenho Realista</h2>
+          <div class="gallery-grid">
+            <img src="c1.jpg" alt="Desenho Realista 01" loading="lazy">
+            <img src="c2.jpg" alt="Desenho Realista 02" loading="lazy">
+            <img src="c3.jpg" alt="Desenho Realista 03" loading="lazy">
+            <img src="c4.jpg" alt="Desenho Realista 04" loading="lazy">
+            <img src="c5.jpg" alt="Desenho Realista 05" loading="lazy">
+            <img src="c6.jpg" alt="Desenho Realista 06" loading="lazy">
+            <img src="c7.jpg" alt="Desenho Realista 07" loading="lazy">
+            <img src="c8.jpg" alt="Desenho Realista 08" loading="lazy">
+            <img src="c9.jpg" alt="Desenho Realista 09" loading="lazy">
+            <img src="c10.jpg" alt="Desenho Realista 10" loading="lazy">
+            <img src="c11.jpg" alt="Desenho Realista 11" loading="lazy">
+            <img src="c12.jpg" alt="Desenho Realista 12" loading="lazy">
+            <img src="c13.jpg" alt="Desenho Realista 13" loading="lazy">
+            <img src="c14.jpg" alt="Desenho Realista 14" loading="lazy">
+            <img src="c15.jpg" alt="Desenho Realista 15" loading="lazy">
+            <img src="c16.jpg" alt="Desenho Realista 16" loading="lazy">
+            <img src="c17.jpg" alt="Desenho Realista 17" loading="lazy">
+            <img src="c18.jpg" alt="Desenho Realista 18" loading="lazy">
+            <img src="c19.jpg" alt="Desenho Realista 19" loading="lazy">
+            <img src="c20.jpg" alt="Desenho Realista 20" loading="lazy">
+            <img src="c21.jpg" alt="Desenho Realista 21" loading="lazy">
+          </div>
+        </div>
+
+        <div class="card depo-section" style="margin-top:14px">
+          <h2 class="section-title">Depoimentos</h2>
+          <div class="cols">
+
+            <div class="depo-list">
+              <div class="testimonial"><img src="m24.jpg" alt="Cliente Mariana R." class="depo-img"><strong>Mariana R.</strong> <span class="stars">★★★★★</span> <div class="muted">Atendimento cuidadoso, simetria perfeita nas sobrancelhas e tattoo com traço limpo e fiel ao desenho.</div></div>
+              <div class="testimonial"><img src="m26.jpg" alt="Cliente Ana C." class="depo-img"><strong>Lucas P.</strong> <span class="stars">★★★★★</span> <div class="muted">Higiene impecável, orientação de pós-procedimento clara e resultado com acabamento profissional.</div></div>
+              <div class="testimonial"><img src="m25.jpg" alt="Cliente Lucas P." class="depo-img"><strong>Ana C.</strong> <span class="stars">★★★★★</span> <div class="muted">Ambiente aconchegante, técnica precisa e resultado natural. Voltarei para novos trabalhos.</div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card" style="margin-top:14px">
+          <h2 class="section-title">Galeria de Clientes</h2>
+          <div class="gallery-grid">
+            <img src="HH01.jpg" alt="Cliente com tatuagem 01" loading="lazy">
+            <img src="HH02.jpg" alt="Cliente com tatuagem 02" loading="lazy">
+            <img src="HH03.jpg" alt="Cliente com tatuagem 03" loading="lazy">
+            <img src="HH04.jpg" alt="Cliente com tatuagem 04" loading="lazy">
+            <img src="HH05.jpg" alt="Cliente com tatuagem 05" loading="lazy">
+            <img src="HH06.jpg" alt="Cliente com tatuagem 06" loading="lazy">
+            <img src="HH07.jpg" alt="Cliente com tatuagem 07" loading="lazy">
+            <img src="HH08.jpg" alt="Cliente com tatuagem 08" loading="lazy">
+            <img src="HH09.jpg" alt="Cliente com tatuagem 09" loading="lazy">
+            <img src="HH10.jpg" alt="Cliente com tatuagem 10" loading="lazy">
+            <img src="H011.jpg" alt="Cliente com tatuagem 11" loading="lazy">
+            <img src="HH012.jpg" alt="Cliente com tatuagem 12" loading="lazy">
+          </div>
+        </div>
+
+        <div class="card" style="margin-top:14px">
+          <h2 class="section-title">Vídeos</h2>
+          <div class="video-grid">
+            <div class="video-card"><video src="VV01.mp4" controls muted playsinline></video></div>
+            <div class="video-card"><video src="VV02.mp4" controls muted playsinline></video></div>
+            <div class="video-card"><video src="VV03.mp4" controls muted playsinline></video></div>
+          </div>
+        </div>
+
+        <div class="card" style="margin-top:14px">
+          <h2 class="section-title">Perguntas Frequentes (FAQ)</h2>
+          <div class="faq-list">
+            <div class="faq-item">
+              <strong>Qual a idade mínima para fazer uma tatuagem?</strong>
+              <p class="muted">A idade mínima é 18 anos. Para menores de idade (a partir de 16 anos), é necessário o consentimento dos pais ou responsável legal, com a presença e assinatura de ambos no estúdio.</p>
+            </div>
+            <div class="faq-item">
+              <strong>Como agendar um horário?</strong>
+              <p class="muted">Você pode agendar seu horário diretamente pelo WhatsApp, clicando no botão flutuante no canto inferior direito da página.</p>
+            </div>
+            <div class="faq-item">
+              <strong>Quais formas de pagamento são aceitas?</strong>
+              <p class="muted">Aceitamos Pix, dinheiro e cartões de débito e crédito (com possibilidade de parcelamento, consulte as condições).</p>
+            </div>
+            <div class="faq-item">
+              <strong>É necessário fazer um orçamento antes?</strong>
+              <p class="muted">Sim, para tatuagens personalizadas e procedimentos de sobrancelhas, é fundamental fazer um orçamento prévio. Assim, podemos entender suas ideias, definir o tamanho, estilo e complexidade, e informar o valor exato.</p>
+            </div>
+          </div>
+        </div>
+
+      </section>
+
+      <aside>
+        <div class="card contact">
+          <h3>Agende seu horário</h3>
+          <div class="info">
+            <div class="line"><strong>Telefone:</strong> <span id="phone">(11) 95794-8190</span></div>
+            <div class="line"><strong>Instagram:</strong> <a class="instagram" href="https://www.instagram.com/denisesantos.tattoo" target="_blank">@denisesantos.tattoo</a></div>
+            <div class="line"><strong>Endereço:</strong> <div class="address">Rua João de Barros N°42, Vila João Ramalho, Santo André - SP</div></div>
+            <div class="line"><strong>Horário:</strong> Segunda a Sábado: 10h às 19h</div>
+          </div>
+
+          </div>
+
+          
+        </div>
+
+        <div class="card" style="margin-top:14px">
+          <h3>Localização</h3>
+          <div style="width: 100%; height: 200px; border-radius: 10px; overflow: hidden;">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3654.8009999999997!2d-46.538500000000004!3d-23.650000000000002!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce424a00000001%3A0x0!2sRua%20Jo%C3%A3o%20de%20Barros%2C%2042%20-%20Vila%20Jo%C3%A3o%20Ramalho%2C%20Santo%20Andr%C3%A9%20-%20SP%2C%2009170-560%2C%20Brasil!5e0!3m2!1spt-BR!2sus!4v1678987654321!5m2!1spt-BR!2sus" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </div>
+        </div>
+
+      </aside>
+    </main>
+
+    <footer>
+      <div>© 2025 Denise Santos — Tattoo & Designer de Sobrancelhas • Todos os direitos reservados</div>
+    </footer>
+  </div>
+
+  <a class="whatsapp-btn" href="https://wa.me/5511957948190?text=Ol%C3%A1%20Denise%2C%20gostaria%20de%20informacoes" target="_blank" aria-label="Agendar pelo WhatsApp" rel="noopener">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M20.52 3.48A11.86 11.86 0 0012 0C5.373 0 .02 5.355.02 12 0 14.154.49 16.208 1.42 18l-1.42 6 6-1.42A11.94 11.94 0 0012 24c6.627 0 12-5.373 12-12 0-3.2-1.246-6.186-3.48-8.52z" fill="#25D366"/><path d="M17.1 14.3c-.3-.15-1.77-.87-2.04-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.34.22-.64.07-.3-.15-1.27-.47-2.42-1.49-.9-.8-1.5-1.79-1.68-2.09-.17-.3-.02-.46.13-.62.13-.13.3-.34.45-.51.15-.17.2-.28.3-.47.1-.18 0-.34-.02-.47-.02-.13-.66-1.6-.9-2.2-.24-.58-.48-.5-.67-.5-.17 0-.37-.02-.57-.02-.2 0-.52.08-.79.37-.27.3-1.02.99-1.02 2.42 0 1.4 1.04 2.75 1.18 2.94.15.2 2.04 3.12 4.95 4.38 3.42 1.5 3.42 1.02 4.04.96.62-.05 1.99-.81 2.27-1.6.27-.8.27-1.48.19-1.6-.07-.12-.27-.19-.57-.34z" fill="#fff"/></svg>
+    <span>Agende pelo WhatsApp</span>
+  </a>
+
+  <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
+
+    function sendWhats(){
+      const msg = encodeURIComponent(document.getElementById('msg').value || 'Olá, gostaria de agendar um horário.');
+      const url = 'https://wa.me/5511957948190?text=' + msg;
+      window.open(url, '_blank');
+    }
+  </script>
+</body>
+</html>
